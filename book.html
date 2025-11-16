@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<center><title>Travel Booking Form</title>
+</head>
+<body  style="background-color:rgb(170, 202, 221)">
+
+<h2>Travel Booking</h2>
+
+<form action="/booking" method="post">  <!-- Replace /booking with your submission endpoint -->
+
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" required><br><br>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" required><br><br>
+
+  <label for="destination">Destination:</label>
+  <select id="destination" name="destination">
+    <option value="Agra">Agra</option>
+    <option value="Rajasthan">Rajasthan</option>
+    <option value="Kerala">Kerala</option>
+    <option value="Hampi">Hampi</option>
+    <option value="shimla">shimla</option>
+    <option value="Goa">Goa</option>
+  </select><br><br>
+
+  <label for="arrival_date">Arrival Date:</label>
+  <input type="date" id="arrival_date" name="arrival_date"><br><br>
+
+  <label for="departure_date">Departure Date:</label>
+  <input type="date" id="departure_date" name="departure_date"><br><br>
+
+  <label for="notes">Notes:</label>
+  <textarea id="notes" name="notes"></textarea><br><br>
+
+  <button type="submit">Book Now</button>
+</center>
+</form>
+
+</body>
+</html>
